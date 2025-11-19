@@ -1,0 +1,6 @@
+qrcode[pil]
+Pillow
+boto3
+moto
+flask
+apig-wsgi
